@@ -210,6 +210,18 @@
 
 <script setup lang="ts">
 import { User, Mail, FolderOpen, ArrowRight, ExternalLink } from 'lucide-vue-next'
+
+onMounted(() => {
+  if (typeof window !== 'undefined' && window.location.hostname === 'diysb.com') {
+    var _hmt: any[] | undefined = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?d7501cac5f6f86a7e95dbedfeb6e4000";
+      var s = document.getElementsByTagName("script")[0]; 
+      s?.parentNode?.insertBefore(hm, s);
+    })();
+  }
+})
 </script>
 
 <style scoped>
