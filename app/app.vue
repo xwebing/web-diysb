@@ -195,14 +195,14 @@
       </section>
 
       <!-- 页脚 -->
-      <footer class="text-center mt-16 pb-8">
+      <footer class="text-center mt-16">
         <div class="w-24 h-px bg-gradient-to-r from-transparent via-fuchsia-400/50 to-transparent mx-auto mb-6"></div>
         <p class="text-fuchsia-200/40 text-sm">
           <span class="text-cyan-400/60">&lt;</span>
           Crafted with passion 
           <span class="text-pink-400/60">/&gt;</span>
         </p>
-        <p class="text-fuchsia-200/30 text-xs mt-2">&copy; 2026 DIY站长. All rights reserved.</p>
+        <p class="text-fuchsia-200/30 text-xs mt-2">&copy; 2026 diysb.com. All rights reserved.</p>
       </footer>
     </div>
   </div>
