@@ -191,6 +191,24 @@
               <ExternalLink class="w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
             </div>
           </a>
+
+          <a href="https://media.diysb.com/" target="_blank" class="project-3d-card group">
+            <div class="aspect-video bg-gradient-to-br from-emerald-500 via-pink-600 to-fuchsia-700 rounded-2xl mb-5 overflow-hidden relative">
+              <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors"></div>
+              <img src="https://api.dicebear.com/7.x/bottts/svg?seed=Text&backgroundColor=ffdfbf" alt="文字转语音、语音转文字工具" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4">
+                <span class="px-3 py-1 bg-white/20 backdrop-blur-md rounded-full text-xs text-white/90 border border-white/10">文字转语音、语音转文字工具</span>
+              </div>
+            </div>
+            <h3 class="font-bold text-xl text-white/90 mb-2 group-hover:text-emerald-300 transition-colors">AI驱动的文本、语音工具</h3>
+            <p class="text-sm text-fuchsia-200/60 mb-4 line-clamp-2">AI驱动的文字转语音、语音转文字免费工具，支持50+种语言</p>
+            <div class="flex items-center gap-2 text-sm text-cyan-300 group-hover:text-cyan-200">
+              <span>访问网站</span>
+              <ExternalLink class="w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+            </div>
+          </a>
+          
         </div>
       </section>
 
