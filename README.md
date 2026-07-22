@@ -28,3 +28,5 @@
 - DIY工具箱（https://tools.diysb.com/）
 - DIY中国数据（https://data.diysb.com/）
 - 王者荣耀世界（https://game.diysb.com/）
+- IT工具箱（https://it.diysb.com/）
+- AI驱动的文本、语音工具（https://media.diysb.com/）

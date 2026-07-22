@@ -209,6 +209,23 @@
             </div>
           </a>
           
+          <a href="https://icon.diysb.com/" target="_blank" class="project-3d-card group">
+            <div class="aspect-video bg-gradient-to-br from-violet-500 via-cyan-600 to-blue-700 rounded-2xl mb-5 overflow-hidden relative">
+              <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors"></div>
+              <img src="https://api.dicebear.com/7.x/bottts/svg?seed=Icon&backgroundColor=a0e7e5" alt="LOGO、Favicon在线生成" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4">
+                <span class="px-3 py-1 bg-white/20 backdrop-blur-md rounded-full text-xs text-white/90 border border-white/10">图标生成工具</span>
+              </div>
+            </div>
+            <h3 class="font-bold text-xl text-white/90 mb-2 group-hover:text-violet-300 transition-colors">LOGO、Favicon在线生成</h3>
+            <p class="text-sm text-fuchsia-200/60 mb-4 line-clamp-2">在线生成专业LOGO和Favicon图标，支持多种格式一键下载</p>
+            <div class="flex items-center gap-2 text-sm text-cyan-300 group-hover:text-cyan-200">
+              <span>访问网站</span>
+              <ExternalLink class="w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+            </div>
+          </a>
+          
         </div>
       </section>
 
