@@ -14,7 +14,7 @@
  * 不做的事：不改任何 class 名、不动 id、不重命名对象属性 —— 这三样一动，
  * Tailwind CDN 和 getElementById 就全废了。
  */
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, cp } from 'node:fs/promises';
 import { gzipSync, brotliCompressSync, constants as zlibConst } from 'node:zlib';
 import path from 'node:path';
 import { minify } from 'html-minifier-terser';
@@ -77,6 +77,15 @@ const out = await minify(src, {
     format: { comments: false, ascii_only: false }
   }
 });
+
+// 把 public/ 里所有文件原样复制到 dist/
+const PUBLIC = 'public';
+try {
+  await cp(PUBLIC, 'dist', { recursive: true });
+  console.log(`public/ -> dist/  已复制`);
+} catch {
+  // public 目录不存在则跳过
+}
 
 await mkdir(path.dirname(OUT), { recursive: true });
 await writeFile(OUT, out, 'utf8');
